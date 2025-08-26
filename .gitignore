@@ -1,0 +1,11 @@
+# Ignore backup and temporary files
+*.bak
+*.tmp
+*.log
+*.DS_Store
+
+# Ignore node_modules if ever used
+node_modules/
+
+# Ignore environment or config backups (but not config.js itself since it's needed)
+config.local.js

@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Agent Registration - Data Bundle</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="https://js.paystack.co/v1/inline.js"></script>
+</head>
+
+<body>
+  <div class="container">
+    
+    <h2>Agent Registration</h2>
+    <p class="note">Register as an agent today for <strong>GHC 30.00</strong></p>
+    
+    <form id="regForm">
+      <input type="text" id="name" placeholder="Full Name" required>
+      <input type="text" id="phone" placeholder="Phone Number" required>
+      <input type="text" id="business" placeholder="Business Name" required>
+      <input type="email" id="email" placeholder="Email Address" required>
+      <button type="button" onClick="payWithPaystack()">Pay & Register</button>
+    </form>
+  </div>
+
+  <script src="config.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
